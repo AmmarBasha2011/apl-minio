@@ -1,20 +1,20 @@
 {
-  "name": "minio",
-  "package": "minio",
-  "version": "1.0.0",
-  "title": "مكتبة minio — مكتبة minio للغة APL للغة APL",
-  "description": "مكتبة minio للغة APL. كلمات عربية للغة APL تلف حزمة minio.",
-  "entry": "minio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "minio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "minio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-minio"
+ "name": "minio",
+ "package": "minio",
+ "version": "1.0.0",
+ "title": "مكتبة minio للغة APL",
+ "description": "مكتبة minio للغة APL. كلمات عربية للغة APL تلف حزمة minio.",
+ "entry": "minio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "minio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "minio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-minio"
 }
