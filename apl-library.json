@@ -3,7 +3,7 @@
  "package": "minio",
  "version": "1.0.0",
  "title": "مكتبة minio للغة APL",
- "description": "مكتبة minio للغة APL. كلمات عربية للغة APL تلف حزمة minio.",
+ "description": "التخزين السحابي المتوافق مع S3 عبر MinIO بأسماء عربية: الحاويات والكائنات.",
  "entry": "minio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
